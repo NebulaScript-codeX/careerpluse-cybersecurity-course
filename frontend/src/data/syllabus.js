@@ -1,0 +1,40 @@
+export const SYLLABI = {
+  cybersecurity: [
+    {
+      id: '01',
+      number: '01',
+      title: 'Cybersecurity Foundations',
+      description:
+        'Core security principles, the CIA Triad, threat actors, attack surfaces, risk management, and defense-in-depth.',
+      estimatedTime: '45 mins',
+      xp: 300,
+      isAvailable: true,
+      lessonCount: 3,
+    },
+    { id: '02', number: '02', title: 'Computer Networking', description: 'OSI & TCP/IP models, packet flow, DNS, HTTP, and network protocols.', estimatedTime: '60 mins', xp: 350, isAvailable: false, lessonCount: 0 },
+    { id: '03', number: '03', title: 'Linux for Hackers', description: 'Shell mastery, permissions, process management, and bash scripting.', estimatedTime: '55 mins', xp: 350, isAvailable: false, lessonCount: 0 },
+    { id: '04', number: '04', title: 'Programming for Security', description: 'Python and JavaScript automation for security tooling and analysis.', estimatedTime: '70 mins', xp: 400, isAvailable: false, lessonCount: 0 },
+    { id: '05', number: '05', title: 'Information Gathering (Recon)', description: 'Passive & active reconnaissance, OSINT, and asset discovery.', estimatedTime: '50 mins', xp: 350, isAvailable: false, lessonCount: 0 },
+    { id: '06', number: '06', title: 'Ethical Hacking (Exploitation)', description: 'Exploitation methodologies, payloads, and post-exploitation basics.', estimatedTime: '75 mins', xp: 450, isAvailable: false, lessonCount: 0 },
+    { id: '07', number: '07', title: 'Web Application Security', description: 'OWASP Top 10, XSS, SQLi, CSRF, and authentication flaws.', estimatedTime: '80 mins', xp: 450, isAvailable: false, lessonCount: 0 },
+    { id: '08', number: '08', title: 'System & Network Hacking', description: 'Privilege escalation, lateral movement, and service exploitation.', estimatedTime: '70 mins', xp: 450, isAvailable: false, lessonCount: 0 },
+    { id: '09', number: '09', title: 'Vulnerability Assessment', description: 'Scanning, CVSS scoring, triage, and remediation reporting.', estimatedTime: '50 mins', xp: 350, isAvailable: false, lessonCount: 0 },
+    { id: '10', number: '10', title: 'Wireless & Mobile Security', description: 'Wi-Fi security protocols, mobile app architecture, and threats.', estimatedTime: '60 mins', xp: 400, isAvailable: false, lessonCount: 0 },
+    { id: '11', number: '11', title: 'API Security', description: 'REST/GraphQL security, broken object level authorization, and rate limiting.', estimatedTime: '55 mins', xp: 400, isAvailable: false, lessonCount: 0 },
+    { id: '12', number: '12', title: 'Database Security', description: 'Hardening SQL/NoSQL databases, access control, and auditing.', estimatedTime: '50 mins', xp: 350, isAvailable: false, lessonCount: 0 },
+    { id: '13', number: '13', title: 'Cloud Security', description: 'IAM, shared responsibility model, and securing cloud workloads.', estimatedTime: '65 mins', xp: 400, isAvailable: false, lessonCount: 0 },
+    { id: '14', number: '14', title: 'DevSecOps & Secured SDLC', description: 'SAST, DAST, container security, and CI/CD pipeline hardening.', estimatedTime: '60 mins', xp: 400, isAvailable: false, lessonCount: 0 },
+    { id: '15', number: '15', title: 'Malware Analysis & Reverse Engineering', description: 'Static & dynamic analysis, disassembly basics, and behavior tracking.', estimatedTime: '80 mins', xp: 500, isAvailable: false, lessonCount: 0 },
+    { id: '16', number: '16', title: 'Active Directory & Enterprise Security', description: 'Kerberos, AD enumeration, Group Policy, and domain hardening.', estimatedTime: '75 mins', xp: 450, isAvailable: false, lessonCount: 0 },
+    { id: '17', number: '17', title: 'Cryptography & PKI', description: 'Symmetric/asymmetric encryption, hashing, TLS, and digital certificates.', estimatedTime: '60 mins', xp: 400, isAvailable: false, lessonCount: 0 },
+    { id: '18', number: '18', title: 'Bug Bounty & Responsible Disclosure', description: 'Scope analysis, reporting workflows, and ethical disclosure.', estimatedTime: '45 mins', xp: 350, isAvailable: false, lessonCount: 0 },
+    { id: '19', number: '19', title: 'Security Operations & SOC', description: 'SIEM, log correlation, alerting, and detection engineering.', estimatedTime: '70 mins', xp: 450, isAvailable: false, lessonCount: 0 },
+    { id: '20', number: '20', title: 'Digital Forensics & Incident Handling', description: 'Evidence preservation, memory/disk forensics, and IR playbooks.', estimatedTime: '75 mins', xp: 450, isAvailable: false, lessonCount: 0 },
+    { id: '21', number: '21', title: 'IoT & Hardware Hacking', description: 'Firmware analysis, UART/JTAG interfaces, and embedded security.', estimatedTime: '65 mins', xp: 450, isAvailable: false, lessonCount: 0 },
+    { id: '22', number: '22', title: 'Advanced Attack & Defense', description: 'Red vs Blue team exercises, evasion, and threat hunting.', estimatedTime: '80 mins', xp: 500, isAvailable: false, lessonCount: 0 },
+    { id: '23', number: '23', title: 'Governance, Risk & Compliance', description: 'ISO 27001, NIST CSF, GDPR, and security policy frameworks.', estimatedTime: '50 mins', xp: 350, isAvailable: false, lessonCount: 0 },
+    { id: '24', number: '24', title: 'Career, Certifications & Next Steps', description: 'Resume building, interview prep, and certification roadmaps.', estimatedTime: '45 mins', xp: 300, isAvailable: false, lessonCount: 0 },
+  ],
+};
+
+export const getSyllabusByCourse = (courseId) => SYLLABI[courseId] || [];
