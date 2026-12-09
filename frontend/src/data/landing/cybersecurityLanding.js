@@ -10,7 +10,7 @@ export const heroData = {
     "Complete hands-on cybersecurity & ethical hacking training — from fundamentals to real-world security practice.",
   primaryCta: {
     label: "Explore Course",
-    to: "/course",
+    to: "/course/syllabus",
   },
   secondaryCta: {
     label: "Watch Briefing",
@@ -289,6 +289,6 @@ export const finalCtaData = {
   heading: "Your cybersecurity journey starts here.",
   description:
     "Join Carrer-Pluse and build the practical skills, portfolio, and confidence to defend modern systems.",
-  primaryCta: { label: "Explore Course", to: "/course" },
+  primaryCta: { label: "Explore Course", to: "/course/syllabus" },
   secondaryCta: { label: "Watch Briefing" },
 };

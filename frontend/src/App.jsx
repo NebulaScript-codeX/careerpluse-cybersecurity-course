@@ -1,15 +1,22 @@
+import { useEffect } from 'react';
 import { BrowserRouter, useLocation } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import Navbar from './components/layout/Navbar.jsx';
 import AppRoutes from './routes.jsx';
+import { useAuthStore } from './store/authStore.js';
 
 function AppShell() {
   const { pathname } = useLocation();
-  const isLanding = pathname === '/';
+  const initializeSession = useAuthStore((s) => s.initializeSession);
+  const hideGlobalNav = pathname === '/' || pathname.startsWith('/course');
+
+  useEffect(() => {
+    initializeSession();
+  }, [initializeSession]);
 
   return (
     <>
-      {!isLanding && <Navbar />}
+      {!hideGlobalNav && <Navbar />}
       <AppRoutes />
     </>
   );

@@ -1,0 +1,252 @@
+.labs-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 24px 48px;
+  color: #e2e8f0;
+}
+
+.labs-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.labs-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #60a5fa;
+  margin: 0 0 6px;
+}
+
+.labs-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.labs-subtitle {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 6px 0 0;
+}
+
+.labs-stats-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #0f1629;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 12px 18px;
+}
+
+.labs-stat-label {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.labs-stat-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.labs-stat-pct {
+  font-size: 12px;
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+.labs-stat-xp {
+  font-size: 18px;
+  font-weight: 700;
+  color: #34d399;
+}
+
+.labs-stat-divider {
+  width: 1px;
+  height: 32px;
+  background: #1e293b;
+}
+
+.labs-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.labs-filter-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.labs-search-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 260px;
+  max-width: 520px;
+}
+
+.labs-search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: #64748b;
+}
+
+.labs-search-input {
+  width: 100%;
+  box-sizing: border-box;
+  background: #0c1222;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 10px 14px 10px 40px;
+  font-size: 13px;
+  color: #e2e8f0;
+  outline: none;
+}
+
+.labs-search-input:focus {
+  border-color: #3b82f6;
+}
+
+.labs-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.labs-pill {
+  padding: 6px 13px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #0f1629;
+  color: #cbd5e1;
+  border: 1px solid #1e293b;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.labs-pill:hover {
+  border-color: #334155;
+  color: #ffffff;
+}
+
+.labs-pill.active-orange {
+  background: #f97316;
+  border-color: #f97316;
+  color: #ffffff;
+}
+
+.labs-pill.active-blue {
+  background: #2563eb;
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+.labs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1024px) {
+  .labs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .labs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.labs-card {
+  background: #0c1222;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.labs-card:hover {
+  border-color: rgba(59, 130, 246, 0.65);
+}
+
+.labs-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 8px;
+}
+
+.labs-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.labs-card-summary {
+  font-size: 12.5px;
+  color: #94a3b8;
+  margin: 8px 0 0;
+  line-height: 1.5;
+}
+
+.labs-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  margin-top: 16px;
+  border-top: 1px solid rgba(30, 41, 59, 0.7);
+}
+
+.labs-card-info {
+  font-size: 12px;
+  color: #94a3b8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.labs-launch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+}
+
+.labs-launch-btn:hover {
+  background: #3b82f6;
+}

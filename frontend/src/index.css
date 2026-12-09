@@ -241,3 +241,18 @@ html {
   color: transparent;
   display: inline-block;
 }
+
+@media (max-width: 900px) {
+  .portal-desktop-sidebar {
+    display: none !important;
+  }
+  .portal-mobile-bar {
+    display: flex !important;
+  }
+}
+
+@media (max-width: 960px) {
+  .portal-two-col {
+    grid-template-columns: 1fr !important;
+  }
+}

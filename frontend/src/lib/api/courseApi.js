@@ -5,7 +5,7 @@ import { getLessonsByModule, getLessonById } from '../../data/lessons/index.js';
 /**
  * Course API layer.
  * Currently backed by local mock data; swap implementations here
- * when connecting to Firebase/REST without changing UI components.
+ * when connecting to REST APIs without changing UI components.
  */
 export const courseApi = {
   async fetchCourses() {

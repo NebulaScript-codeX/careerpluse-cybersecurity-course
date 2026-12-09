@@ -232,8 +232,8 @@ sha256sum installer.tar.gz`,
       id: "cs-m01-l03",
       lessonNumber: 3,
       title: "Threats, Vulnerabilities, Exploits & Risk",
-      estimatedTime: "30 min",
-      xp: 175,
+      estimatedTime: "90–120 min",
+      xp: 150,
       sections: [
         {
           id: "cs-m01-l03-s1",
@@ -301,8 +301,8 @@ sha256sum installer.tar.gz`,
       id: "cs-m01-l04",
       lessonNumber: 4,
       title: "Cybersecurity Kill Chain & Attack Lifecycle",
-      estimatedTime: "35 min",
-      xp: 175,
+      estimatedTime: "90–120 min",
+      xp: 150,
       sections: [
         {
           id: "cs-m01-l04-s1",
@@ -374,8 +374,8 @@ sha256sum installer.tar.gz`,
       id: "cs-m01-l05",
       lessonNumber: 5,
       title: "Defense-in-Depth, Zero Trust & Security Controls",
-      estimatedTime: "30 min",
-      xp: 175,
+      estimatedTime: "90–120 min",
+      xp: 150,
       sections: [
         {
           id: "cs-m01-l05-s1",
