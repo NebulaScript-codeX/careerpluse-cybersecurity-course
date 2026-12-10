@@ -12,6 +12,7 @@ import CareerOutcomesSection from "./components/CareerOutcomesSection.jsx";
 import CertificationPreviewSection from "./components/CertificationPreviewSection.jsx";
 import FinalCtaSection from "./components/FinalCtaSection.jsx";
 import LandingFooter from "./components/LandingFooter.jsx";
+import BriefingVideoModal from "./components/BriefingVideoModal.jsx";
 import {
   heroData,
   introSectionData,
@@ -38,10 +39,10 @@ export default function LandingPage() {
     setTheme((prev) => (prev === "dark" ? "light" : "dark"));
   };
 
+  const [showBriefingModal, setShowBriefingModal] = useState(false);
+
   const handleWatchBriefing = () => {
-    toast("Program briefing video will be available soon. Explore the 24-module curriculum!", {
-      icon: "🎬",
-    });
+    setShowBriefingModal(true);
   };
 
   return (
@@ -68,6 +69,10 @@ export default function LandingPage() {
           <FinalCtaSection data={finalCtaData} onWatchBriefing={handleWatchBriefing} />
         </main>
         <LandingFooter />
+        <BriefingVideoModal
+          isOpen={showBriefingModal}
+          onClose={() => setShowBriefingModal(false)}
+        />
       </div>
     </MotionConfig>
   );
